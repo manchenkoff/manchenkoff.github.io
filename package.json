@@ -13,11 +13,11 @@
     "upgrade": "pnpm self-update && npx nuxt upgrade --dedupe && pnpm up && pnpm lint"
   },
   "dependencies": {
-    "@iconify-json/lucide": "^1.2.161",
-    "@iconify-json/simple-icons": "^1.2.104",
-    "@nuxt/kit": "^4.7.0",
+    "@iconify-json/lucide": "^1.2.164",
+    "@iconify-json/simple-icons": "^1.2.105",
+    "@nuxt/kit": "^4.7.1",
     "@nuxt/ui": "^4.13.1",
-    "nuxt": "^4.7.0",
+    "nuxt": "^4.7.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "vue": "latest",
