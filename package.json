@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@iconify-json/lucide": "^1.2.170",
-    "@iconify-json/simple-icons": "^1.2.107",
+    "@iconify-json/simple-icons": "^1.2.108",
     "@nuxt/kit": "^4.7.1",
     "@nuxt/ui": "^4.13.3",
     "nuxt": "^4.7.1",
